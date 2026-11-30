@@ -1,4 +1,3 @@
-html
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -171,7 +170,7 @@ html
             padding: 0.3rem;
         }
 
-        /* ========== BANNER FEIRA (proporcional no desktop e mobile) ========== */
+        /* ========== BANNER FEIRA ========== */
         .banner-feira {
             display: block;
             margin-top: 70px;
@@ -749,6 +748,122 @@ html
             font-size: 0.85rem;
         }
 
+        /* ========== EDITAIS ========== */
+        .editais-section { padding: 5rem 2rem; background: var(--white); }
+        .editais-container { max-width: 1300px; margin: 0 auto; }
+        .editais-intro {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-top: -1.5rem;
+            margin-bottom: 3rem;
+        }
+        .editais-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+        }
+        .edital-card {
+            background: var(--white);
+            border: 2px solid var(--light-green);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .edital-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--card-hover);
+            border-color: var(--accent-color);
+        }
+        .edital-icone {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            font-size: 3rem;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        .edital-icone-resultado {
+            background: linear-gradient(135deg, var(--laranja-1), var(--laranja-2));
+        }
+        .edital-info { padding: 2rem; flex: 1; display: flex; flex-direction: column; }
+        .edital-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 0.3rem 0.9rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
+            align-self: flex-start;
+            color: var(--white);
+        }
+        .edital-tag-aberto { background: var(--secondary-color); }
+        .edital-tag-resultado { background: var(--laranja-1); }
+        .edital-info h3 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 0.4rem;
+        }
+        .edital-subtitulo {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .edital-descricao { color: var(--text-light); margin-bottom: 1.2rem; line-height: 1.6; }
+        .edital-detalhes {
+            list-style: none;
+            background: var(--light-green);
+            border-radius: 10px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .edital-detalhes li {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 0.35rem 0;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+        .edital-detalhes li i { color: var(--primary-color); width: 18px; text-align: center; }
+        .edital-acoes {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            margin-top: auto;
+        }
+        .btn-edital, .btn-edital-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: all 0.3s;
+            flex: 1;
+            min-width: 140px;
+        }
+        .btn-edital {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(46,125,50,0.3);
+        }
+        .btn-edital:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(46,125,50,0.4); }
+        .btn-edital-outline {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        .btn-edital-outline:hover { background: var(--primary-color); color: var(--white); }
+
         /* ========== DIRETORIA ========== */
         .diretoria-section { padding: 5rem 2rem; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
         .diretoria-container .section-title { color: var(--white); }
@@ -866,6 +981,7 @@ html
                 <li><a href="#home">Início</a></li>
                 <li><a href="#historia">Nossa História</a></li>
                 <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#editais">Editais</a></li>
                 <li><a href="#diretoria">Diretoria</a></li>
                 <li><a href="#contato">Contato</a></li>
                 <li class="nav-buttons">
@@ -1228,6 +1344,78 @@ html
         </div>
     </section>
 
+    <!-- ========== EDITAIS ========== -->
+    <section id="editais" class="editais-section">
+        <div class="editais-container">
+            <h2 class="section-title">Editais</h2>
+            <p class="editais-intro">
+                Consulte os editais e resultados dos processos seletivos do CIDH.
+            </p>
+
+            <div class="editais-grid">
+
+                <!-- CARD 1: EDITAL -->
+                <div class="edital-card">
+                    <div class="edital-icone">
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                    </div>
+                    <div class="edital-info">
+                        <span class="edital-tag edital-tag-aberto">Inscrições Abertas</span>
+                        <h3>Edital de Seleção de Expositores</h3>
+                        <p class="edital-subtitulo">Feira Local de Empreendedorismo de Eusébio | Projeto Rede Empreender</p>
+                        <p class="edital-descricao">
+                            Seleção de <strong>40 expositores</strong> para a Feira de Empreendedorismo de Eusébio/CE,
+                            nos dias <strong>10, 11, 17 e 18 de dezembro de 2026</strong>. Participação gratuita.
+                        </p>
+                        <ul class="edital-detalhes">
+                            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Eusébio/CE</li>
+                            <li><i class="fas fa-calendar-alt" aria-hidden="true"></i> Inscrições até 27/11/2026, às 17h</li>
+                            <li><i class="fas fa-users" aria-hidden="true"></i> 40 vagas + cadastro de reserva</li>
+                        </ul>
+                        <div class="edital-acoes">
+                            <a href="EDITAL - FEIRA EUSEBIO.pdf" target="_blank" rel="noopener" class="btn-edital">
+                                <i class="fas fa-eye" aria-hidden="true"></i> Abrir Edital
+                            </a>
+                            <a href="EDITAL - FEIRA EUSEBIO.pdf" download class="btn-edital-outline">
+                                <i class="fas fa-download" aria-hidden="true"></i> Baixar PDF
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: RESULTADO -->
+                <div class="edital-card">
+                    <div class="edital-icone edital-icone-resultado">
+                        <i class="fas fa-list-check" aria-hidden="true"></i>
+                    </div>
+                    <div class="edital-info">
+                        <span class="edital-tag edital-tag-resultado">Resultado</span>
+                        <h3>Resultado Edital Expositores Eusébio</h3>
+                        <p class="edital-subtitulo">Feira Local de Empreendedorismo de Eusébio | Projeto Rede Empreender</p>
+                        <p class="edital-descricao">
+                            Confira a lista de <strong>expositores classificados</strong> e do
+                            <strong>cadastro de reserva</strong> para a Feira de Empreendedorismo de Eusébio/CE.
+                        </p>
+                        <ul class="edital-detalhes">
+                            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Eusébio/CE</li>
+                            <li><i class="fas fa-calendar-alt" aria-hidden="true"></i> Publicado em 30/11/2026</li>
+                            <li><i class="fas fa-user-check" aria-hidden="true"></i> Classificados + Cadastro de Reserva</li>
+                        </ul>
+                        <div class="edital-acoes">
+                            <a href="RESULTADO - EXPOSITORES EUSEBIO.pdf" target="_blank" rel="noopener" class="btn-edital">
+                                <i class="fas fa-eye" aria-hidden="true"></i> Abrir Resultado
+                            </a>
+                            <a href="RESULTADO - EXPOSITORES EUSEBIO.pdf" download class="btn-edital-outline">
+                                <i class="fas fa-download" aria-hidden="true"></i> Baixar PDF
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
     <!-- ========== DIRETORIA ========== -->
     <section id="diretoria" class="diretoria-section">
         <div class="diretoria-container">
@@ -1264,6 +1452,7 @@ html
                 <p><a href="#home">Início</a></p>
                 <p><a href="#historia">Nossa História</a></p>
                 <p><a href="#projetos">Projetos</a></p>
+                <p><a href="#editais">Editais</a></p>
                 <p><a href="#" id="btnTransparenciaFooter">Portal da Transparência</a></p>
                 <p><a href="#" id="btnEmendaFooter">Emenda 2026</a></p>
             </div>
