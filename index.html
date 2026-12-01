@@ -1,3 +1,10 @@
+Sim, com o código que preparei abaixo vai funcionar perfeitamente para as duas coisas:
+1. **Visualizar:** O botão vai abrir o GitHub, que tem um visualizador de PDF nativo. O usuário vai conseguir ler o PDF direto na tela.
+2. **Baixar:** O botão vai forçar o download do arquivo direto para o celular ou computador do usuário.
+
+Eu atualizei o código completo com o link do novo arquivo (`resutadofeiraceara.pdf`) que você mandou. Basta copiar todo o código abaixo e substituir no seu arquivo.
+
+```html
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -1402,10 +1409,18 @@
                             <li><i class="fas fa-user-check" aria-hidden="true"></i> Classificados + Cadastro de Reserva</li>
                         </ul>
                         <div class="edital-acoes">
-                            <a href="resutadoeusebiofeira.pdf.pdf" target="_blank" rel="noopener" class="btn-edital">
+                            <!-- VISUALIZAR: Abre o PDF no GitHub -->
+                            <a href="https://github.com/institucionalosc/institucionalofical/blob/main/resutadofeiraceara.pdf" 
+                               target="_blank" 
+                               rel="noopener" 
+                               class="btn-edital">
                                 <i class="fas fa-eye" aria-hidden="true"></i> Abrir Resultado
                             </a>
-                            <a href="resutadoeusebiofeira.pdf.pdf" download="resultado-feira-eusebio.pdf" class="btn-edital-outline">
+                            
+                            <!-- BAIXAR: Baixa o PDF -->
+                            <a href="https://raw.githubusercontent.com/institucionalosc/institucionalofical/main/resutadofeiraceara.pdf" 
+                               download="resutadofeiraceara.pdf" 
+                               class="btn-edital-outline">
                                 <i class="fas fa-download" aria-hidden="true"></i> Baixar PDF
                             </a>
                         </div>
@@ -1688,3 +1703,4 @@
     </script>
 </body>
 </html>
+```
